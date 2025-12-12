@@ -1,0 +1,13 @@
+git init 
+git add .
+git status
+git commit -m "First Commit"
+git log
+git log --oneline
+git branch
+git checkout dev
+git checkout master --> Switching branch 
+git checkout -b dev --> creating new branch and switching to the new branch
+git remote add origin https://github.com/Rachaggariani/FormationFrontend.git
+git push -u origin dev
+git merge master --> 5edma fel dev bech tmergiha lele branch master 
